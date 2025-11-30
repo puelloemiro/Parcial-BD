@@ -30,6 +30,7 @@ public class Articulo {
     public void setResumen(String resumen) { this.resumen = resumen; }
     public void setRevista(String revista) { this.revista = revista; }
     public void setYear(int year) { this.year = year; }
+    public void setId(int id) { this.id = id; }
 
     @Override
     public String toString() {

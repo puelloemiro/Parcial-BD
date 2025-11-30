@@ -35,4 +35,9 @@ public class ArticuloService {
     public void eliminarArticulo(int id) {
         repository.eliminar(id);
     }
+
+    // Exponer el repositorio para permitir detección del adaptador desde la UI
+    public ArticuloRepository getRepository() {
+        return this.repository;
+    }
 }
